@@ -1,4 +1,4 @@
-* [Home](/index.html)
+* [Home](index.html)
  * Docs sublevel 2
 * How To
  * How to 1

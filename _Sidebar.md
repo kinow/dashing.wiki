@@ -1,6 +1,11 @@
 * [[Home]]
- * Docs sublevel 2
-* How To
- * How to 1
- * How to 2
-* Test
+* User Guide
+ * Installing Dashing
+ * Configuration
+  * Change default Dashboard
+ * Widgets
+  * Debug incoming widget data
+  * Additional Widgets
+* Integrations
+ * Databases
+  * Define a data model and store history data to database

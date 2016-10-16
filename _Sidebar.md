@@ -1,9 +1,9 @@
 * [[Home]]
 * User Guide
  * Installing Dashing
-  * Running Dashing on Puma
-  * Running Dashing on Nginx
-  * Running Dashing on Heroku
+  * Nginx with Passenger
+  * Puma
+  * Heroku
  * Configuration
   * Add Authentication
   * Change default Dashboard
@@ -15,7 +15,7 @@
   * Additional Widgets
   * Set up a graph
  * Tips
-  * 
+  * ...
 * Integrations
  * Databases
   * Define a data model and store history data to database
